@@ -20,7 +20,7 @@ The code to run the plots are in the titles of the graphs. You'll notice that th
 
 ![Figure 5: Conditional distribution of US institutions by journal, for Cell, Nature and Science.](images/conditional_bio_2.png)
 
-![Figure 6: Conditional distribution of US institutions by journal, for Cell, Nature and Science -- different layout.](images/conditional_bio_3.png)
+![Figure 6: Conditional distribution of US institutions by journal, for Cell, Nature and Science -- different layout.](images/conditional_bio_3_bis.png)
 
 ![Figure 7: Conditional distribution of exportation value by exporting country.](images/conditional_trade_1.png)
 
