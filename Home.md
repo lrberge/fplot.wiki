@@ -1,4 +1,10 @@
-`fplot` is a `R` package made for the easy plotting of distributions. The problem when it comes to distributions is that we often face a variety of data, each requiring a different type of layout: we don't represent the distribution of categorical variables similarly to continuous variables, and regarding the latter heavily skewed data may require a special treatment. The aim of `fplot` is to automatically make choices for the user in order to always display meaningful (and hopefully beautiful!) graphs. 
+<a href="https://cran.r-project.org/web/checks/check_results_fplot.html"><img src="https://cranchecks.info/badges/flavor/release/fplot" alt="CRAN status"></a>
+<a href="https://cran.r-project.org/web/packages/fplot/index.html"><img src="http://www.r-pkg.org/badges/version/fplot" alt="Version"> </a>
+<a href="https://www.rdocumentation.org/trends"> <img src="https://cranlogs.r-pkg.org/badges/fplot" alt = "Downloads"> </a>
+
+`fplot` is a `R` package made for the easy plotting of distributions. 
+
+The problem when it comes to distributions is that we often face a variety of data, each requiring a different type of layout: we don't represent the distribution of categorical variables similarly to continuous variables, and regarding the latter heavily skewed data may require a special treatment. The aim of `fplot` is to automatically make choices for the user in order to always display meaningful (and hopefully beautiful!) graphs. 
 
 This wiki page shows a brief gallery of `fplot` possibilities. For a more detailed introduction, please see the [walk-through](https://github.com/lrberge/fplot/wiki/other/fplot_walkthrough.pdf).
 
