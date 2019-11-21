@@ -16,17 +16,17 @@ One aim of `fplot`is to easily export graphs, it therefore includes a tool to re
 
 The code to run the plots are in the titles of the graphs. You'll notice that the same command line can result in a various set of graphs. 
 
-![Figure 1: Distribution of US institutions production (by number of publications in biology).](images/regular_bio.png)
+![Figure 1: Distribution of US institutions production (by number of publications in economics).](images/regular_pub.png)
 
 ![Figure 2: Distribution of exportation volumes.](images/regular_trade.png)
 
 ![Figure 3: Distribution of petal length.](images/regular_iris.png)
 
-![Figure 4: Conditional distribution of US institutions by journal.](images/conditional_bio_1.png)
+![Figure 4: Conditional distribution of US institutions by journal.](images/conditional_pub_1.png)
 
-![Figure 5: Conditional distribution of US institutions by journal, for Cell, Nature and Science.](images/conditional_bio_2.png)
+![Figure 5: Conditional distribution of US institutions by journal, for Cell, Nature and Science.](images/conditional_pub_2.png)
 
-![Figure 6: Conditional distribution of US institutions by journal, for Cell, Nature and Science -- different layout.](images/conditional_bio_3_bis.png)
+![Figure 6: Conditional distribution of US institutions by journal, for Cell, Nature and Science -- different layout.](images/conditional_pub_3_bis.png)
 
 ![Figure 7: Conditional distribution of exportation value by exporting country.](images/conditional_trade_1.png)
 
@@ -36,7 +36,9 @@ The code to run the plots are in the titles of the graphs. You'll notice that th
 
 ![Figure 10: Conditional distribution of petal length by species -- different layout.](images/conditional_iris_2.png)
 
-![Figure 11: Distribution of US institutions production, weighted by journal quality.](images/weighted_bio.png)
+![Figure 10: Conditional distribution of petal length by species -- Stacked.](images/conditional_iris_3.png)
+
+![Figure 11: Distribution of US institutions production, weighted by journal quality.](images/weighted_pub.png)
 
 ![Figure 12: Distribution of exporting value by exporting country.](images/weighted_trade_1.png)
 
@@ -45,3 +47,13 @@ The code to run the plots are in the titles of the graphs. You'll notice that th
 ![Figure 14: Distribution of exporting value by importing country, the sample is split by the top exporters.](images/weighted_conditional_trade_1.png)
 
 ![Figure 15: Distribution of exporting value by importing country, the sample is split by the top exporters -- bar for the "other" group.](images/weighted_conditional_trade_2.png)
+
+![Figure 16: Conditional production of US institution, conditional on year, stacked.](images/weighted_stacked_pub.png)
+
+![Figure 17: Distribution of exporting value by importing country, the sample is split by the top exporters -- Stacked.](images/weighted_stacked_trade.png)
+
+![Figure 18: Cumulative distribution of publications in top 5% journals.](images/cumul_pub.png)
+
+![Figure 19: Cumulative distribution of exportations by value.](images/cumul_trade.png)
+
+
