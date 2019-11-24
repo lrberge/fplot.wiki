@@ -8,7 +8,7 @@ The problem when it comes to distributions is that we often face a variety of da
 
 This wiki page shows a brief gallery of `fplot` possibilities. For a more detailed introduction, please see the [walk-through](https://cran.r-project.org/web/packages/fplot/vignettes/fplot_walkthrough.html) ([pdf version](other/fplot_walkthrough.pdf)).
 
-The data sets used are `us_pub_bio` (from `fplot`) relating to publications in biology from US institutions, `trade` (from package `fixest`) relating to trade value for some products in the European Union, and the `iris` data set (from base `R`).
+The data sets used are `us_pub_bio` (from `fplot`) relating to publications in economics from US institutions, `trade` (from package `fixest`) relating to trade value for some products in the European Union, and the `iris` data set (from base `R`).
 
 One aim of `fplot`is to easily export graphs, it therefore includes a tool to relabel the variable names *globally* (once and for all!). The following line is run before plotting the graphs:
 
