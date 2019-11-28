@@ -1,6 +1,6 @@
 <a href="https://cran.r-project.org/web/checks/check_results_fplot.html"><img src="https://cranchecks.info/badges/flavor/release/fplot" alt="CRAN status"></a>
 <a href="https://cran.r-project.org/web/packages/fplot/index.html"><img src="http://www.r-pkg.org/badges/version/fplot" alt="Version"> </a>
-<a href="https://www.rdocumentation.org/trends"> <img src="https://cranlogs.r-pkg.org/badges/fplot" alt = "Downloads"> </a>
+<a href="https://ipub.com/dev-corner/apps/r-package-downloads/"> <img src="https://cranlogs.r-pkg.org/badges/fplot" alt = "Downloads"> </a>
 
 `fplot` is a `R` package made for the easy plotting of distributions. 
 
